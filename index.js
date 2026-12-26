@@ -14,9 +14,9 @@ function add(a, b) {
 }
 console.log(add(5, 3));
 
-function subtract(a, b) {
-    return a - b;
+function divide(a, b) {
+    return a / b;
 }   
-console.log(subtract(4, 6));
+console.log(divide(12, 3));
 
 console.log("Goodbye, World!");
