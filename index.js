@@ -14,3 +14,7 @@ function add(a, b) {
 }
 console.log(add(5, 3));
 
+function multiply(a, b) {
+    return a * b;
+}   
+console.log(multiply(4, 6));
