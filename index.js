@@ -1,7 +1,6 @@
 console.log("Hello, World!");
 
-console.log(greet("Alice"));
-console.log(greet("Bob"));
+
 console.log(greet("Charlie"));
 
 
@@ -20,3 +19,8 @@ function divide(a, b) {
 console.log(divide(12, 3));
 
 console.log("Goodbye, World!");
+
+
+function multiply(a, b) {
+    return a * b;
+}   
